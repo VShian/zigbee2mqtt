@@ -76,7 +76,9 @@ tsconfig.types.tsbuildinfo
 
 # Ignore config
 data/*
+!data/configuration.yaml
 !data/configuration.example.yaml
+!data/external_converters
 data-bench
 
 # commit-user-lookup.json

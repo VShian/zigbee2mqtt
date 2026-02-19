@@ -1,0 +1,7 @@
+mqtt:
+  base_topic: zigbee2mqtt
+  server: 'mqtt://localhost'
+serial:
+  port: /dev/ttyUSB0  # Check if it is ttyUSB0 or ttyACM0
+frontend:
+  port: 8080
